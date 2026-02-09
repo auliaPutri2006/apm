@@ -617,37 +617,7 @@ button:focus {
   color: white !important;
 }
 
-/* .tech-icons {
-  font-size: 4.5em !important;
-  margin: 15px !important;
-  padding: 10px !important;
-  opacity: 0.93 !important;
-  border: 1.7px solid rgba(51, 155, 255, 0.637) !important; 
-  vertical-align: middle !important;
-  text-align: center !important;
-  border-radius: 5px !important;
-  display: table !important;
-  box-shadow: 4px 5px 4px 3px rgba(20, 130, 255, 0.137) !important; 
-  overflow: hidden !important;
-  transition: all 0.4s ease 0s !important;
-}
 
-@media (max-width: 767px) {
-  .tech-icons {
-    margin: 10px !important;
-  }
-}
-
-.tech-icons:hover {
-  transform: scale(1.05) !important;
-  overflow: hidden !important;
-  border: 2.2px solid rgba(0, 162, 255, 0.883) !important; 
-}
-
-.tech-icon-images {
-  padding: 20px !important;
-  line-height: 1.6 !important;
-} */
 
 
 .quote-card-view {
@@ -847,9 +817,7 @@ button:focus {
     transform: rotate(360deg) scale(1);
   }
 }
-/* ===============================
-   EDUCATION CARD – FUTURISTIC UI
-   =============================== */
+
 
 .education-card {
   position: relative;
@@ -883,7 +851,7 @@ box-shadow:
   cursor: pointer;
 }
 
-/* === Neon glow di pinggir === */
+
 .education-card::before {
   content: "";
   position: absolute;
@@ -909,7 +877,7 @@ box-shadow:
   transition: opacity 0.35s ease;
 }
 
-/* === Hover: naik + glow kuat === */
+
 .education-card:hover {
   transform: translateY(-10px) scale(1.015);
   border-color: rgba(79, 163, 255, 0.85);
@@ -923,7 +891,7 @@ box-shadow:
   opacity: 1;
 }
 
-/* === Click / Active: pressed neon === */
+
 .education-card:active {
   transform: scale(0.98);
 
@@ -932,7 +900,7 @@ box-shadow:
     inset 0 0 25px rgba(79, 163, 255, 0.35);
 }
 
-/* === Icon style === */
+
 .edu-icon {
   font-size: 1.8rem;
   color: #4fa3ff;
@@ -946,7 +914,7 @@ box-shadow:
   filter: drop-shadow(0 0 14px rgba(79, 163, 255, 0.95));
 }
 
-/* === Text tuning biar clean === */
+
 .education-card h5,
 .education-card h6 {
   color: #ffffff;
@@ -976,20 +944,20 @@ box-shadow:
 
 .edu-points li {
   text-align: justify;
-  color: #cfe7ff; /* biru muda, lebih kontras tapi soft */
+  color: #cfe7ff; 
   font-size: 0.95rem;
   line-height: 1.6;
   margin-bottom: 0.5rem;
   position: relative;
 }
 
-/* bullet custom biar futuristic */
+
 .edu-points li::marker {
-  color: #4fa3ff; /* accent biru neon */
+  color: #4fa3ff; 
 }
 
 
-/* KOTAK UTAMA */
+
 .tech-icons {
    font-size: 4.5em !important;
   margin: 15px !important;
@@ -1036,7 +1004,7 @@ box-shadow:
   overflow: hidden !important;
   transition: all 0.4s ease 0s !important;
   
-  /* Efek glow default biru sedang */
+  
   box-shadow: 0 0 10px rgba(70, 130, 220, 0.4),
               0 0 20px rgba(70, 130, 220, 0.2),
               4px 5px 4px 3px rgba(4, 60, 168, 0.137) !important;
@@ -1047,14 +1015,13 @@ box-shadow:
   overflow: hidden !important;
   border: 2.2px solid rgba(65, 140, 230, 0.883) !important;
   
-  /* Efek glow lebih kuat saat hover */
   box-shadow: 0 0 20px rgba(70, 130, 220, 0.8),
               0 0 40px rgba(70, 130, 220, 0.5),
               0 0 60px rgba(30, 144, 255, 0.3),
               4px 5px 4px 3px rgba(4, 60, 168, 0.137) !important;
 }
 
-/* Optional: Animasi glow berdenyut */
+
 @keyframes glow {
   0%, 100% {
     box-shadow: 0 0 10px rgba(70, 130, 220, 0.4),
@@ -1068,7 +1035,7 @@ box-shadow:
   }
 }
 
-/* Uncomment jika mau animasi berdenyut */
+
 .tech-icons {
   animation: glow 2s ease-in-out infinite;
 }
@@ -1091,26 +1058,26 @@ box-shadow:
   cursor: pointer;
 }
 
-/* ===== HOVER (floating) ===== */
+
 .project-card-view:hover {
   transform: translateY(-10px) scale(1.03);
   box-shadow: 0 25px 45px rgba(160, 90, 255, 0.25);
 }
 
-/* ===== CLICK / ACTIVE (selected feel) ===== */
+
 .project-card-view:active {
   transform: translateY(-4px) scale(0.98);
   box-shadow: 0 15px 30px rgba(160, 90, 255, 0.35);
 }
 
-/* ===== FOCUS (keyboard & accessibility) ===== */
+
 .project-card-view:focus-within {
   transform: scale(1.04);
   box-shadow: 0 0 0 2px rgba(160, 90, 255, 0.4),
               0 30px 60px rgba(160, 90, 255, 0.35);
 }
 
-/* ===== OPTIONAL: SELECTED STATE (kalau nanti pakai React state) ===== */
+
 .project-card-view.is-selected {
   transform: scale(1.06);
   box-shadow: 0 0 0 2px rgba(160, 90, 255, 0.45),
@@ -1119,7 +1086,7 @@ box-shadow:
   z-index: 20;
 }
 
-/* IMAGE */
+
 .project-card-view img {
   border-radius: 16px;
   padding: 8px;
@@ -1130,7 +1097,7 @@ box-shadow:
   transform: scale(1.03);
 }
 
-/* ===== BADGE ===== */
+
 .project-badge {
   position: absolute;
   top: 14px;
@@ -1159,7 +1126,7 @@ box-shadow:
   color: #8fd3ff;
 }
 
-/* ===== TOOLS ===== */
+
 .project-tools {
   display: flex;
   flex-wrap: wrap;
